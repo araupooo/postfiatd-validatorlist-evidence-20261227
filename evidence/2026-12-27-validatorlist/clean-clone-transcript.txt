@@ -1,0 +1,24 @@
+Clean-copy rerun transcript (2026-12-27)
+========================================
+$ cp -r pack-validatorlist /tmp/night27-clone-validatorlist/pack-validatorlist
+$ cd /tmp/night27-clone-validatorlist/pack-validatorlist/evidence/2026-12-27-validatorlist
+$ python3 harness/model.py --json-out /tmp/night27-clone-validatorlist/harness.json \
+    --log-out /tmp/night27-clone-validatorlist/harness.log
+harness_exit=0
+passed 60/60
+digest sha256:6a0a69986a3cf2c59eedbcb3153616d66b9755f0346e9fc9983bcc8a3cf69fd1
+
+$ cmp logs/harness.json /tmp/night27-clone-validatorlist/harness.json
+json_byte_identical
+$ cmp logs/harness.log /tmp/night27-clone-validatorlist/harness.log
+log_byte_identical
+$ sha256sum logs/harness.json /tmp/night27-clone-validatorlist/harness.json \
+    logs/harness.log /tmp/night27-clone-validatorlist/harness.log
+54beda88d13e950017598526b07243124e681931a376e2430c921cd63decbac4  logs/harness.json
+54beda88d13e950017598526b07243124e681931a376e2430c921cd63decbac4  /tmp/night27-clone-validatorlist/harness.json
+1050d90233542441830e6a87123e5018a98f1e3883408c72e40506227e65bc33  logs/harness.log
+1050d90233542441830e6a87123e5018a98f1e3883408c72e40506227e65bc33  /tmp/night27-clone-validatorlist/harness.log
+
+Result: harness output is deterministic; clean-copy rerun is
+byte-identical to the packaged logs. The harness is a synthetic
+stdlib model and does not execute postfiatd.
