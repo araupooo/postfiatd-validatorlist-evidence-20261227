@@ -1,0 +1,249 @@
+{
+  "digest_sha256": "6a0a69986a3cf2c59eedbcb3153616d66b9755f0346e9fc9983bcc8a3cf69fd1",
+  "executes_postfiatd": false,
+  "harness": "synthetic-stdlib-model",
+  "passed": 60,
+  "results": [
+    {
+      "case": "manifest-regular-accepted",
+      "pass": true
+    },
+    {
+      "case": "manifest-missing-master-sig-rejected",
+      "pass": true
+    },
+    {
+      "case": "manifest-version-nonzero-rejected",
+      "pass": true
+    },
+    {
+      "case": "manifest-bad-domain-rejected",
+      "pass": true
+    },
+    {
+      "case": "manifest-revocation-no-signing-accepted",
+      "pass": true
+    },
+    {
+      "case": "manifest-revocation-with-signing-rejected",
+      "pass": true
+    },
+    {
+      "case": "manifest-regular-missing-signing-rejected",
+      "pass": true
+    },
+    {
+      "case": "manifest-signing-equals-master-rejected",
+      "pass": true
+    },
+    {
+      "case": "manifest-verify-both-sigs",
+      "pass": true
+    },
+    {
+      "case": "manifest-verify-revoked-master-sig-only",
+      "pass": true
+    },
+    {
+      "case": "cache-stale-equal-sequence",
+      "pass": true
+    },
+    {
+      "case": "cache-invalid-signature",
+      "pass": true
+    },
+    {
+      "case": "cache-master-used-as-ephemeral",
+      "pass": true
+    },
+    {
+      "case": "cache-ephemeral-reused",
+      "pass": true
+    },
+    {
+      "case": "cache-ephemeral-is-master",
+      "pass": true
+    },
+    {
+      "case": "cache-capped-zero-capacity",
+      "pass": true
+    },
+    {
+      "case": "cache-uncapped-bypasses-zero",
+      "pass": true
+    },
+    {
+      "case": "cache-eviction-oldest-untrusted",
+      "pass": true
+    },
+    {
+      "case": "cache-promote-frees-slot",
+      "pass": true
+    },
+    {
+      "case": "cache-revocation-supersedes",
+      "pass": true
+    },
+    {
+      "case": "cache-nothing-supersedes-revocation",
+      "pass": true
+    },
+    {
+      "case": "cache-default-max-untrusted-1000",
+      "pass": true
+    },
+    {
+      "case": "vl-accepted",
+      "pass": true
+    },
+    {
+      "case": "vl-untrusted-publisher",
+      "pass": true
+    },
+    {
+      "case": "vl-revoked-publisher-untrusted",
+      "pass": true
+    },
+    {
+      "case": "vl-no-signing-key-untrusted",
+      "pass": true
+    },
+    {
+      "case": "vl-invalid-manifest-untrusted",
+      "pass": true
+    },
+    {
+      "case": "vl-bad-blob-signature-invalid",
+      "pass": true
+    },
+    {
+      "case": "vl-missing-fields-invalid",
+      "pass": true
+    },
+    {
+      "case": "vl-expiration-not-after-effective-invalid",
+      "pass": true
+    },
+    {
+      "case": "vl-stale-sequence",
+      "pass": true
+    },
+    {
+      "case": "vl-same-sequence",
+      "pass": true
+    },
+    {
+      "case": "vl-expired",
+      "pass": true
+    },
+    {
+      "case": "vl-pending-first-seen",
+      "pass": true
+    },
+    {
+      "case": "vl-pending-newer-than-max",
+      "pass": true
+    },
+    {
+      "case": "vl-known-sequence",
+      "pass": true
+    },
+    {
+      "case": "parse-v1-single",
+      "pass": true
+    },
+    {
+      "case": "parse-v1-with-v2-field-malformed",
+      "pass": true
+    },
+    {
+      "case": "parse-v2-five-blobs-ok",
+      "pass": true
+    },
+    {
+      "case": "parse-v2-six-blobs-malformed",
+      "pass": true
+    },
+    {
+      "case": "parse-v2-with-v1-field-malformed",
+      "pass": true
+    },
+    {
+      "case": "apply-lists-supported-versions",
+      "pass": true
+    },
+    {
+      "case": "threshold-small-publisher-counts",
+      "pass": true
+    },
+    {
+      "case": "threshold-majority",
+      "pass": true
+    },
+    {
+      "case": "quorum-67pct-of-100",
+      "pass": true
+    },
+    {
+      "case": "quorum-ceiling",
+      "pass": true
+    },
+    {
+      "case": "quorum-negative-unl-60pct-floor",
+      "pass": true
+    },
+    {
+      "case": "quorum-minimum-override",
+      "pass": true
+    },
+    {
+      "case": "quorum-disabled-unavailable-at-threshold",
+      "pass": true
+    },
+    {
+      "case": "quorum-enabled-below-error-threshold",
+      "pass": true
+    },
+    {
+      "case": "quorum-error-threshold-other-side",
+      "pass": true
+    },
+    {
+      "case": "trusted-meets-threshold-not-revoked",
+      "pass": true
+    },
+    {
+      "case": "negative-unl-effective-and-seen",
+      "pass": true
+    },
+    {
+      "case": "cleanup-remaining-superseded",
+      "pass": true
+    },
+    {
+      "case": "cleanup-remaining-at-or-below-current",
+      "pass": true
+    },
+    {
+      "case": "rotate-last-ready-pending",
+      "pass": true
+    },
+    {
+      "case": "rotate-none-ready",
+      "pass": true
+    },
+    {
+      "case": "broadcast-gate-known-sequence-expired-status",
+      "pass": true
+    },
+    {
+      "case": "clear-unl-blocked-all-available",
+      "pass": true
+    },
+    {
+      "case": "refresh-interval-clamp",
+      "pass": true
+    }
+  ],
+  "total": 60
+}
